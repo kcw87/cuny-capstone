@@ -13,8 +13,7 @@
     <!-- INTRO -->
     <header class="intro">
       <figure class="hero">
-        <img src="photos/hero.jpg" alt="Describe your hero photo here.">
-        style="width: 300px; height: auto;"
+        <img src="photos/hero.jpg" style="width: 300px; height: auto;" alt="Describe your hero photo here.">
         <figcaption>(Photographer name)</figcaption>
       </figure>
 
