@@ -1,127 +1,43 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Audio Files Portfolio | Your Name</title>
-  <meta name="description" content="A portfolio of my coursework in Audio Files, the upper-level audio course at the CUNY Craig Newmark Graduate School of Journalism.">
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-  <main class="page">
+.page {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 1rem;
+  font-family: Georgia, serif;
+  line-height: 1.5;
+}
 
-    <!-- INTRO -->
-    <header class="intro">
-      <figure class="hero">
-        <img src="photos/hero.jpg" style="width: 300px; height: auto;" alt="Describe your hero photo here.">
-        <figcaption>(Photographer name)</figcaption>
-      </figure>
+.hero img {
+  width: 300px;
+  height: auto;
+}
 
-      <h1>Your Name: reporter, Audio Files</h1>
-      <p class="dek">One-line summary of your semester goes here.</p>
-      <p class="byline">By <a href="https://example.com">Your Name</a> | Month DD, YYYY</p>
+.story-photo img {
+  width: auto;
+  height: 150px;
+}
 
-      <p>Opening paragraph: introduce Audio Files and the course at the CUNY Craig Newmark Graduate School of Journalism.</p>
-      <p>Second paragraph: summarize your work across the semester (stories reported, episodes produced, social posts, hosting, and so on).</p>
-      <p>Lead-in to the stories below: here&rsquo;s a rundown of the segments I contributed to.</p>
-    </header>
+figcaption {
+  font-size: 0.85rem;
+  color: #666;
+}
 
-    <!-- STORY 1 -->
-    <section class="story" id="story-1">
-      <h2>Story 1</h2>
-      <figure class="story-photo">
-        <img src="photos/story-1.jpg" alt="Describe the photo for story 1.">
-        <figcaption>(Photographer name)</figcaption>
-      </figure>
-      <h3 class="story-title">Headline for story 1</h3>
-      <audio controls preload="none">
-        <source src="audio/story-1.m4a" type="audio/mp4">
-        Your browser does not support the audio element.
-      </audio>
-      <p class="role"><strong>Role: Reporter</strong></p>
-      <p>Write about how you reported and produced this story: what happened, what you learned, what you would do differently.</p>
-      <p>Add a second paragraph here if you need one.</p>
-    </section>
+.dek {
+  font-size: 1.2rem;
+  font-style: italic;
+}
 
-    <!-- STORY 2 -->
-    <section class="story" id="story-2">
-      <h2>Story 2</h2>
-      <figure class="story-photo">
-        <img src="photos/story-2.jpg" alt="Describe the photo for story 2.">
-        <figcaption>(Photographer name)</figcaption>
-      </figure>
-      <h3 class="story-title">Headline for story 2</h3>
-      <audio controls preload="none">
-        <source src="audio/story-2.m4a" type="audio/mp4">
-        Your browser does not support the audio element.
-      </audio>
-      <p class="role"><strong>Role: Host and reporter</strong></p>
-      <p>Write about how you reported and produced this story.</p>
-      <p>Add a second paragraph here if you need one.</p>
-    </section>
+.byline {
+  color: #666;
+}
 
-    <!-- STORY 3 -->
-    <section class="story" id="story-3">
-      <h2>Story 3</h2>
-      <figure class="story-photo">
-        <img src="photos/story-3.jpg" alt="Describe the photo for story 3.">
-        <figcaption>(Photographer name)</figcaption>
-      </figure>
-      <h3 class="story-title">Headline for story 3</h3>
-      <audio controls preload="none">
-        <source src="audio/story-3.m4a" type="audio/mp4">
-        Your browser does not support the audio element.
-      </audio>
-      <p class="role"><strong>Role: Producer and reporter</strong></p>
-      <p>Write about how you reported and produced this story.</p>
-      <p>Add a second paragraph here if you need one.</p>
-    </section>
+.story-title {
+  margin-bottom: 0.5rem;
+}
 
-    <!-- STORY 4 -->
-    <section class="story" id="story-4">
-      <h2>Story 4</h2>
-      <figure class="story-photo">
-        <img src="photos/story-4.jpg" alt="Describe the photo for story 4.">
-        <figcaption>(Photographer name)</figcaption>
-      </figure>
-      <h3 class="story-title">Headline for story 4</h3>
-      <audio controls preload="none">
-        <source src="audio/story-4.m4a" type="audio/mp4">
-        Your browser does not support the audio element.
-      </audio>
-      <p class="role"><strong>Role: Reporter</strong></p>
-      <p>Write about how you reported and produced this story.</p>
-      <p>Add a second paragraph here if you need one.</p>
-    </section>
+.role {
+  margin: 0.5rem 0;
+}
 
-    <!-- STORY 5 -->
-    <section class="story" id="story-5">
-      <h2>Story 5</h2>
-      <figure class="story-photo">
-        <img src="photos/story-5.jpg" alt="Describe the photo for story 5.">
-        <figcaption>(Photographer name)</figcaption>
-      </figure>
-      <h3 class="story-title">Headline for story 5</h3>
-      <audio controls preload="none">
-        <source src="audio/story-5.m4a" type="audio/mp4">
-        Your browser does not support the audio element.
-      </audio>
-      <p class="role"><strong>Role: Producer and reporter</strong></p>
-      <p>Write about how you reported and produced this story.</p>
-      <p>Add a second paragraph here if you need one.</p>
-    </section>
-
-    <!-- CLOSING -->
-    <section class="closing">
-      <h2>Closing headline</h2>
-      <p>Thank your professors, classmates, and audio engineers here.</p>
-      <p>Reflect on what the course meant for your work going forward.</p>
-      <figure class="hero">
-        <img src="photos/group.jpg" alt="Describe your group photo here.">
-        <figcaption>(Photographer name)</figcaption>
-      </figure>
-    </section>
-
-  </main>
-</body>
-</html>
+audio {
+  width: 100%;
+}
