@@ -30,10 +30,6 @@ figcaption {
   color: #666;
 }
 
-.story-title {
-  margin-bottom: 0.5rem;
-}
-
 .role {
   margin: 0.5rem 0;
 }
@@ -43,6 +39,6 @@ audio {
 }
 
 body {
-  background-color: #f5f5dc;
+  background-color: #fcfcf8;
   color: #333;
 }
