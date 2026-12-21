@@ -20,19 +20,23 @@
 figcaption {
   font-size: 0.85rem;
   color: #666;
+  text-transform: lowercase;
 }
 
 .dek {
   font-size: 1.2rem;
   font-style: italic;
+  text-transform: lowercase;
 }
 
 .byline {
   color: #666;
+  text-transform: lowercase;
 }
 
 .role {
   margin: 0.5rem 0;
+  text-transform: lowercase;
 }
 
 audio {
@@ -42,8 +46,10 @@ audio {
 body {
   background-color: #fcfcf8;
   color: #333;
+  text-transform: lowercase;
 }
 
 figure {
   margin: 0;
+  text-transform: lowercase;
 }
