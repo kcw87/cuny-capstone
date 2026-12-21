@@ -41,3 +41,8 @@ figcaption {
 audio {
   width: 100%;
 }
+
+body {
+  background-color: #f5f5dc;
+  color: #333;
+}
