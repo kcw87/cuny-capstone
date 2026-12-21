@@ -4,6 +4,7 @@
   padding: 1rem;
   font-family: Georgia, serif;
   line-height: 1.5;
+  text-transform: lowercase;
 }
 
 .hero img {
